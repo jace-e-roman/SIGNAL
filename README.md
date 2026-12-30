@@ -29,3 +29,6 @@ uv run pytest
 ```
 
 See [RESEARCH_PROTOCOL.md](RESEARCH_PROTOCOL.md) and [NOTEBOOK_INDEX.md](NOTEBOOK_INDEX.md) for the full 30-notebook experimental roadmap.
+
+## License
+The code is under the [MIT License](LICENSE). The datasets keep their original terms. The manuscript, poster and logos are not covered.

@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "SIGNAL (qevora.finance): Adaptive Financial Machine Learning Under Distribution Shift"
 readme = "README.md"
 requires-python = ">=3.11"
+license = { text = "MIT" }
 dependencies = [
     "numpy>=1.26",
     "pandas>=2.2",
